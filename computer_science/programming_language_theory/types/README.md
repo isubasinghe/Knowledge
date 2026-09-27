@@ -14,4 +14,6 @@ Static disciplines that classify program values and rule out classes of errors b
 - Higher-rank types allow $\forall$ inside function arguments.
 - System F makes impredicative universal introduction and elimination explicit.
 - GADT pattern matching refines local types using constructor-specific equalities.
+- Session types make communication protocols and endpoint duality part of the type discipline.
+- Type-system implementation combines kinds, unification, elaboration, subtyping, rows, recursive types, and normalization.
 - Curry-Howard: types ≅ propositions; programs ≅ proofs.

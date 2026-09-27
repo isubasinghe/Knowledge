@@ -16,3 +16,4 @@ Multiple networked nodes that coordinate to appear as one system. The interestin
 - Parallel speedup: $S(p)=T_1/T_p$; efficiency: $E(p)=S(p)/p$
 - BSP cost per superstep: $w+gh+L$; LogP exposes latency, overhead, gap, and processor count.
 - Message cost model: $T(n)=\alpha+\beta n$
+- TCP flow control protects receivers; congestion control adapts in-flight data to network capacity.

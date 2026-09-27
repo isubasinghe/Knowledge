@@ -16,3 +16,5 @@ Mathematical foundations of computation: complexity, computability, constructive
 - Master theorem compares $f(n)$ in $T(n)=aT(n/b)+f(n)$ with $n^{\log_ba}$.
 - Cut elimination removes intermediate lemmas from sequent proofs; incompleteness limits what arithmetic theories can prove.
 - Kripke frames interpret modal accessibility and intuitionistic growth of information.
+- Linear logic tracks assumptions as resources; proof nets expose the dependency structure of proofs.
+- Skolemization replaces existential witnesses with fresh functions while preserving satisfiability.

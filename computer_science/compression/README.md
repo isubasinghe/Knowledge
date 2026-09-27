@@ -11,3 +11,4 @@ Encoding data with fewer bits by exploiting statistical structure. Lossless comp
 - Shannon entropy: $H(X) = -\sum_i p_i \log_2 p_i$
 - Source coding: rates above entropy are asymptotically achievable; rates below entropy are not.
 - Channel coding: rates below $C=\max_{p(x)}I(X;Y)$ admit asymptotically reliable codes.
+- A code of distance $d$ corrects $\lfloor(d-1)/2\rfloor$ errors; Reed–Solomon codes meet the Singleton bound.

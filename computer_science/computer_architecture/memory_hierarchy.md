@@ -12,6 +12,8 @@ A memory hierarchy combines small fast storage with progressively larger slower 
 - A TLB miss requires a hardware or software page-table walk.
 - Huge pages increase TLB reach but increase allocation granularity and fragmentation risk.
 - Roofline bound: performance $\leq\min(P_{peak},\ bandwidth\times arithmetic\ intensity)$.
+- Hardware prefetchers detect streams, strides, or correlations and issue speculative fills before demand accesses.
+- Prefetch timeliness, accuracy, and coverage trade latency reduction against wasted bandwidth and cache pollution.
 
 ## Resources
 

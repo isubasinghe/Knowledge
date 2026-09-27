@@ -12,3 +12,5 @@ OS topics relevant to distributed and multicore systems: memory and address spac
 - Capability systems make authority explicit through unforgeable references.
 - Microkernels move services out of the trusted kernel and rely on fast IPC.
 - Boot, linking/loading, and drivers connect executable code to initialized hardware and kernel services.
+- Multilevel page tables, TLB shootdowns, and ASIDs maintain virtual-address translations across cores.
+- Descriptor rings, DMA, virtio, batching, and zero-copy shape high-performance I/O paths.

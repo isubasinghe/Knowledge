@@ -7,8 +7,10 @@ Mathematically proving that a program (or hardware design) satisfies a specifica
 ## Key facts
 
 - **SMT** (Satisfiability Modulo Theories): SAT extended with theories of integers, reals, arrays, bitvectors — Z3, CVC5.
+- **Solver architecture**: DPLL(T), congruence closure, theory combination, quantifier instantiation, and interpolation.
 - **Separation logic**: extension of Hoare logic with $P * Q$ for disjoint heaps; enables the frame rule and local reasoning.
 - **Weak memory models**: x86-TSO, ARMv8, C11 — reasoning about reorderings under relaxed consistency.
+- **Memory fences**: language- and ISA-level constraints on ordering and visibility.
 - **Dafny / Viper**: program verifiers that discharge proof obligations to SMT solvers.
 - **Refinement**: proves that concrete steps and traces implement an abstract specification.
 - **Distributed verification**: safety invariants, liveness, fairness, and protocol refinement.

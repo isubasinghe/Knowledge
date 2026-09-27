@@ -7,8 +7,10 @@ Encode program correctness obligations as formulas in a decidable first-order th
 ## Key formulas
 
 - Hoare triple: $\{P\}\ C\ \{Q\}$
-- Verification condition: $P \land \mathrm{wp}(C, Q) \models \bot$? (SMT-encoded)
+- Verification condition: prove $P\Rightarrow\mathrm{wp}(C,Q)$ by checking $P\land\neg\mathrm{wp}(C,Q)$ is unsatisfiable.
 - DPLL(T): SAT search modulo decision procedures for each theory $T$.
+- Congruence closure decides equality with uninterpreted functions; Nelson–Oppen combines compatible theory solvers.
+- Quantifiers are commonly handled heuristically with E-matching triggers and model-based instantiation.
 
 ## Tools 
   * Verus (I worked on this at ETH Zuerich) 
