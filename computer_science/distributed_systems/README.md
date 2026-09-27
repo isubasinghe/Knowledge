@@ -17,3 +17,4 @@ Multiple networked nodes that coordinate to appear as one system. The interestin
 - BSP cost per superstep: $w+gh+L$; LogP exposes latency, overhead, gap, and processor count.
 - Message cost model: $T(n)=\alpha+\beta n$
 - TCP flow control protects receivers; congestion control adapts in-flight data to network capacity.
+- Consensus and atomic broadcast implement one another under standard assumptions; read/write registers alone cannot solve wait-free consensus for two processes.

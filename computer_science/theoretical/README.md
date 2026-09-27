@@ -18,3 +18,5 @@ Mathematical foundations of computation: complexity, computability, constructive
 - Kripke frames interpret modal accessibility and intuitionistic growth of information.
 - Linear logic tracks assumptions as resources; proof nets expose the dependency structure of proofs.
 - Skolemization replaces existential witnesses with fresh functions while preserving satisfiability.
+- Gödel completeness equates first-order semantic consequence with formal provability.
+- Assuming $P\ne NP$, Ladner's theorem guarantees NP-intermediate languages.

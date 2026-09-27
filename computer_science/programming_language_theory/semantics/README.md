@@ -14,3 +14,4 @@ Formal meaning of programs. Three classical styles: *operational* (how it runs, 
 - Interaction trees represent effectful, recursive computations coinductively.
 - Scott-continuous functions give recursive programs least fixed-point denotations.
 - Labelled transition systems support trace semantics and strong or weak bisimulation.
+- Strong normalization rules out every infinite reduction sequence for well-typed terms in calculi such as STLC and System F.

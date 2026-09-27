@@ -10,3 +10,4 @@ Optimization studies how to minimize or maximize objectives under constraints. I
 - Dual variables attach prices or certificates to primal constraints.
 - Weak duality bounds every primal feasible objective by every dual feasible objective.
 - Strong duality equates optimal primal and dual values under the relevant hypotheses.
+- Von Neumann minimax equates maximin and minimax values for finite two-player zero-sum games.

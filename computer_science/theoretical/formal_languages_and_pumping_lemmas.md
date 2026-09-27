@@ -10,6 +10,8 @@ Formal-language theory relates grammars and automata to classes of languages. Pu
 - The context-free pumping lemma uses $w=uvxyz$ and pumps $v$ and $y$ together.
 - Satisfying a pumping property is necessary but not sufficient for regularity or context-freeness.
 - Myhill–Nerode gives an exact characterization: a language is regular iff it has finitely many right-congruence classes.
+- Nerode equivalence is $x\equiv_Ly$ iff $\forall z.\ xz\in L\Leftrightarrow yz\in L$.
+- Those equivalence classes correspond exactly to the states of the unique minimal DFA up to renaming.
 
 ## Resources
 

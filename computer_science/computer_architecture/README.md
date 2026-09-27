@@ -12,3 +12,4 @@ Computer architecture connects instruction-set semantics to processor organizati
 - Little's law: concurrency $=\text{throughput}\times\text{latency}$.
 - Amdahl's law bounds gains from accelerating only part of a workload.
 - DMA transfers data between devices and memory; IOMMUs translate and isolate device accesses.
+- LRU has the stack property, so increasing a fully associative LRU cache cannot increase misses.

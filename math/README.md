@@ -12,3 +12,4 @@ The study of structure, quantity, change, and space using formal reasoning. Subd
 - Binomial theorem: $(x+y)^n=\sum_{k=0}^{n}\binom{n}{k}x^{n-k}y^k$
 - Category composition: $h\circ(g\circ f)=(h\circ g)\circ f$
 - LP weak duality: every dual-feasible objective bounds every primal-feasible objective.
+- Queueing utilization law: $U=XS$.

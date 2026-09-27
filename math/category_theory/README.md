@@ -12,6 +12,7 @@ Category theory studies mathematical structures through objects and the morphism
 - An isomorphism $f:A\to B$ has an inverse $f^{-1}$ with both composites equal to identities.
 - Products, coproducts, limits, and adjunctions are characterized by universal properties.
 - Yoneda identifies natural transformations from a hom-functor with elements of the target functor.
+- Co-Yoneda reconstructs a functor as a coend of representables weighted by its values.
 - Initial algebras support folds over inductive structures; final coalgebras support unfolds and coinductive behavior.
 
 ## Resources
