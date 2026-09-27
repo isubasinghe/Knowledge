@@ -10,4 +10,5 @@ Formal meaning of programs. Three classical styles: *operational* (how it runs, 
 - Big-step: $e \Downarrow v$
 - Denotational: $\llbracket e \rrbracket : \text{Env} \to \text{Val}$
 - Hoare triple (axiomatic): $\{P\}\ C\ \{Q\}$
-
+- Induction reasons about least fixed points; coinduction reasons about greatest fixed points.
+- Interaction trees represent effectful, recursive computations coinductively.

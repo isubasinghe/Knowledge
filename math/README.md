@@ -2,7 +2,7 @@
 
 ## Basic idea
 
-The study of structure, quantity, change, and space using formal reasoning. Subdivides into algebra (structure), analysis (change), geometry/topology (space), logic/set theory (foundations) and discrete math.
+The study of structure, quantity, change, and space using formal reasoning. Subdivides into algebra and category theory (structure), analysis (change), geometry/topology (space), logic/set theory (foundations), and discrete mathematics.
 
 ## Key formulas
 
@@ -10,4 +10,4 @@ The study of structure, quantity, change, and space using formal reasoning. Subd
 - Pythagoras: $a^2+b^2=c^2$
 - Fundamental theorem of calculus: $\int_a^b f'(x)\,dx = f(b)-f(a)$
 - Binomial theorem: $(x+y)^n=\sum_{k=0}^{n}\binom{n}{k}x^{n-k}y^k$
-
+- Category composition: $h\circ(g\circ f)=(h\circ g)\circ f$

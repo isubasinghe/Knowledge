@@ -2,7 +2,7 @@
 
 ## Basic idea
 
-The study of computation: what can be computed, how efficiently, and with which abstractions. Spans theory (complexity, computability), systems (OS, distributed), languages, data structures, and AI.
+The study of computation: what can be computed, how efficiently, and with which abstractions. Spans theory, architecture, systems, languages, databases, graphs, data structures, verification, search, and AI.
 
 ## Key formulas
 
@@ -10,4 +10,5 @@ The study of computation: what can be computed, how efficiently, and with which 
 - Master theorem: $T(n) = a T(n/b) + f(n)$
 - Shannon entropy: $H(X) = -\sum_i p_i \log p_i$
 - Church-Turing thesis: computable = Turing-computable
-
+- Handshaking lemma: $\sum_{v\in V}\deg(v)=2|E|$
+- Serializability: concurrent transactions are equivalent to some serial execution.

@@ -10,4 +10,7 @@ Concrete representations of data that admit efficient operations. Choice of stru
 - Amortised cost: $\sum_i \hat c_i \ge \sum_i c_i$ (potential method)
 - Hash-table load factor: $\lambda = n/m$
 - Balanced BST height: $O(\log n)$
-
+- Octree branching factor in 3D: $2^3=8$
+- Non-blocking progress guarantees: wait-free $\subset$ lock-free $\subset$ obstruction-free.
+- Persistent balanced trees use $O(\log n)$ path copying per update.
+- Potential method: $\hat c_i=c_i+\Phi(D_i)-\Phi(D_{i-1})$ bounds amortized operation sequences.

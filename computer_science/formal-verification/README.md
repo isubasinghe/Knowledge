@@ -10,3 +10,9 @@ Mathematically proving that a program (or hardware design) satisfies a specifica
 - **Separation logic**: extension of Hoare logic with $P * Q$ for disjoint heaps; enables the frame rule and local reasoning.
 - **Weak memory models**: x86-TSO, ARMv8, C11 — reasoning about reorderings under relaxed consistency.
 - **Dafny / Viper**: program verifiers that discharge proof obligations to SMT solvers.
+- **Refinement**: proves that concrete steps and traces implement an abstract specification.
+- **Distributed verification**: safety invariants, liveness, fairness, and protocol refinement.
+- **Program logics**: Hoare triples, weakest preconditions, loop invariants, and well-founded variants.
+- **Abstract interpretation**: sound fixed-point approximation over abstract domains.
+- **Temporal logic**: safety, liveness, fairness, and branching- or linear-time behavior.
+- **Model checking**: exhaustive or symbolic state exploration with counterexample traces.

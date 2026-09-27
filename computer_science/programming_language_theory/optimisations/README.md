@@ -9,4 +9,4 @@ Semantics-preserving program transformations that make code run faster or smalle
 - Data-flow analyses solve fixpoints over a lattice on the CFG.
 - Common: constant propagation, dead-code elimination, CSE, loop-invariant code motion, inlining, peephole.
 - SSA form makes most of these one-pass and local.
-
+- Cache tiling improves locality; SIMD vectorization applies one operation across packed data.

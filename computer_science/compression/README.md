@@ -9,4 +9,5 @@ Encoding data with fewer bits by exploiting statistical structure. Lossless comp
 - Shannon source-coding bound: $\bar L \ge H(X)$
 - Kraft inequality: $\sum_i 2^{-l_i} \le 1$
 - Shannon entropy: $H(X) = -\sum_i p_i \log_2 p_i$
-
+- Source coding: rates above entropy are asymptotically achievable; rates below entropy are not.
+- Channel coding: rates below $C=\max_{p(x)}I(X;Y)$ admit asymptotically reliable codes.
