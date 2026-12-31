@@ -10,6 +10,7 @@ Mathematically proving that a program (or hardware design) satisfies a specifica
 - **Solver architecture**: DPLL(T), congruence closure, theory combination, quantifier instantiation, and interpolation.
 - **Separation logic**: extension of Hoare logic with $P * Q$ for disjoint heaps; enables the frame rule and local reasoning.
 - **Weak memory models**: x86-TSO, ARMv8, C11 — reasoning about reorderings under relaxed consistency.
+- **Memory-object models & provenance**: CompCert block–offset models, pointer provenance, aliasing (Stacked/Tree Borrows), and UB as refinement freedom.
 - **Memory fences**: language- and ISA-level constraints on ordering and visibility.
 - **Dafny / Viper**: program verifiers that discharge proof obligations to SMT solvers.
 - **Refinement**: proves that concrete steps and traces implement an abstract specification.

@@ -2,7 +2,7 @@
 
 ## Basic idea
 
-The study of computation: what can be computed, how efficiently, and with which abstractions. Spans theory, architecture, systems, languages, databases, graphs, data structures, verification, security, search, and AI.
+The study of computation: what can be computed, how efficiently, and with which abstractions. Spans theory, architecture, systems, parallel and HPC, languages, databases, graphs, data structures, verification, security, search, and AI.
 
 ## Key formulas
 
